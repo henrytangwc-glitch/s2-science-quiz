@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCE1F2" />
+      <stop offset="55%" stop-color="#E8DCFF" />
+      <stop offset="100%" stop-color="#D7F7EE" />
+    </linearGradient>
+    <linearGradient id="liquid" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF9AD5" />
+      <stop offset="100%" stop-color="#7EE8CE" />
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="56" fill="url(#bg)" />
+  <!-- Sparkles -->
+  <path d="M52 54l5 12 12 5-12 5-5 12-5-12-12-5 12-5z" fill="#FFD166" />
+  <path d="M206 46l4 9 9 4-9 4-4 9-4-9-9-4 9-4z" fill="#FF8AC9" />
+  <circle cx="198" cy="186" r="6" fill="#FFFFFF" opacity="0.85" />
+  <circle cx="56" cy="192" r="8" fill="#FFFFFF" opacity="0.7" />
+  <!-- Bunny Ears -->
+  <ellipse cx="102" cy="70" rx="16" ry="38" transform="rotate(-12 102 70)" fill="#FFFFFF" stroke="#B695E8" stroke-width="4" />
+  <ellipse cx="102" cy="72" rx="8" ry="24" transform="rotate(-12 102 72)" fill="#FFC2E2" />
+  <ellipse cx="154" cy="70" rx="16" ry="38" transform="rotate(12 154 70)" fill="#FFFFFF" stroke="#B695E8" stroke-width="4" />
+  <ellipse cx="154" cy="72" rx="8" ry="24" transform="rotate(12 154 72)" fill="#FFC2E2" />
+  <!-- Bunny Head -->
+  <ellipse cx="128" cy="128" rx="54" ry="46" fill="#FFFFFF" stroke="#B695E8" stroke-width="4" />
+  <!-- Goggles -->
+  <rect x="78" y="96" width="100" height="28" rx="14" fill="#FF9ED2" opacity="0.35" />
+  <circle cx="104" cy="116" r="17" fill="#EBF8FF" stroke="#FF7BC2" stroke-width="4.5" />
+  <circle cx="152" cy="116" r="17" fill="#EBF8FF" stroke="#FF7BC2" stroke-width="4.5" />
+  <path d="M121 116h14" stroke="#FF7BC2" stroke-width="4.5" stroke-linecap="round" />
+  <!-- Eyes & Blush -->
+  <circle cx="104" cy="117" r="6" fill="#44305A" />
+  <circle cx="106" cy="114.5" r="2.2" fill="#FFFFFF" />
+  <circle cx="152" cy="117" r="6" fill="#44305A" />
+  <circle cx="154" cy="114.5" r="2.2" fill="#FFFFFF" />
+  <ellipse cx="89" cy="136" rx="9" ry="5" fill="#FFB5D8" opacity="0.7" />
+  <ellipse cx="167" cy="136" rx="9" ry="5" fill="#FFB5D8" opacity="0.7" />
+  <path d="M121 134q7 7 14 0" fill="none" stroke="#44305A" stroke-width="3.5" stroke-linecap="round" />
+  <!-- Flask -->
+  <path d="M116 164h24v16l24 34a14 14 0 0 1-11.5 22h-49A14 14 0 0 1 92 214l24-34z" fill="#FFFFFF" stroke="#9B7EDE" stroke-width="4.5" />
+  <path d="M104 202h48l10 14a10 10 0 0 1-8 16h-52a10 10 0 0 1-8-16z" fill="url(#liquid)" />
+  <circle cx="122" cy="212" r="4" fill="#FFFFFF" opacity="0.85" />
+  <circle cx="137" cy="220" r="3" fill="#FFFFFF" opacity="0.85" />
+  <circle cx="129" cy="192" r="4.5" fill="#7EE8CE" opacity="0.85" />
+</svg>

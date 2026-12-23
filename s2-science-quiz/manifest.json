@@ -1,0 +1,24 @@
+{
+  "name": "S2 Science Sparkle Quiz",
+  "short_name": "Science Quiz",
+  "description": "Form 2 Science Unit 7 (Sections 7.1–7.2) interactive multiple-choice quiz for iPhone.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFF6FB",
+  "theme_color": "#F7D9EE",
+  "icons": [
+    {
+      "src": "./assets/apple-touch-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

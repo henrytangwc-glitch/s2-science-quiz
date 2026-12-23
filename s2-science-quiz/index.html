@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>S2 Science Sparkle Quiz</title>
+  <meta name="description" content="Form 2 Science Unit 7: Living Things and Air (Sections 7.1–7.2) interactive multiple-choice quiz." />
+  <meta name="theme-color" content="#F7D9EE" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Science Quiz" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="./assets/icon.svg" />
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="bg-decor" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <canvas id="celebration-canvas" aria-hidden="true"></canvas>
+  <div id="sparkle-layer" aria-hidden="true"></div>
+
+  <main class="app-shell">
+    <!-- ==================== SCREEN 1: WELCOME ==================== -->
+    <section id="screen-welcome" class="screen active" aria-label="Quiz welcome screen">
+      <div class="welcome-card">
+        <span class="unit-pill">✨ Form 2 Science • Unit 7 (7.1–7.2)</span>
+
+        <div class="hero-mascot-wrap">
+          <svg viewBox="0 0 180 180" class="hero-mascot-svg" role="img" aria-label="Mochi the Science Bunny mascot">
+            <defs>
+              <linearGradient id="heroFlask" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#FF94D2" />
+                <stop offset="100%" stop-color="#76E8C9" />
+              </linearGradient>
+            </defs>
+            <circle cx="90" cy="94" r="76" fill="#FFFFFF" fill-opacity="0.72" />
+            <!-- Sparkles -->
+            <path d="M24 44l3.5 8 8 3.5-8 3.5-3.5 8-3.5-8-8-3.5 8-3.5z" fill="#FFD166" />
+            <path d="M154 36l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="#FF8AC9" />
+            <!-- Ears -->
+            <ellipse cx="70" cy="44" rx="12" ry="30" transform="rotate(-12 70 44)" fill="#FFFFFF" stroke="#B695E8" stroke-width="3.5" />
+            <ellipse cx="70" cy="46" rx="6" ry="18" transform="rotate(-12 70 46)" fill="#FFC4E3" />
+            <ellipse cx="110" cy="44" rx="12" ry="30" transform="rotate(12 110 44)" fill="#FFFFFF" stroke="#B695E8" stroke-width="3.5" />
+            <ellipse cx="110" cy="46" rx="6" ry="18" transform="rotate(12 110 46)" fill="#FFC4E3" />
+            <!-- Head -->
+            <ellipse cx="90" cy="88" rx="42" ry="35" fill="#FFFFFF" stroke="#B695E8" stroke-width="3.5" />
+            <!-- Goggles -->
+            <circle cx="72" cy="77" r="13" fill="#EBF8FF" stroke="#FF78BE" stroke-width="3.8" />
+            <circle cx="108" cy="77" r="13" fill="#EBF8FF" stroke="#FF78BE" stroke-width="3.8" />
+            <path d="M85 77h10" stroke="#FF78BE" stroke-width="3.8" stroke-linecap="round" />
+            <!-- Eyes & Smile -->
+            <circle cx="72" cy="78" r="4.6" fill="#3D2B54" />
+            <circle cx="73.6" cy="76" r="1.7" fill="#FFFFFF" />
+            <circle cx="108" cy="78" r="4.6" fill="#3D2B54" />
+            <circle cx="109.6" cy="76" r="1.7" fill="#FFFFFF" />
+            <ellipse cx="60" cy="94" rx="7" ry="4" fill="#FFB5D8" opacity="0.75" />
+            <ellipse cx="120" cy="94" rx="7" ry="4" fill="#FFB5D8" opacity="0.75" />
+            <path d="M84 93q6 6 12 0" fill="none" stroke="#3D2B54" stroke-width="3" stroke-linecap="round" />
+            <!-- Bubbling Flask -->
+            <path d="M81 116h18v12l17 25a10 10 0 0 1-8.2 15.8H72.2A10 10 0 0 1 64 153l17-25z" fill="#FFFFFF" stroke="#9B7EDE" stroke-width="3.5" />
+            <path d="M72 145h36l7 10a7 7 0 0 1-5.8 11H70.8a7 7 0 0 1-5.8-11z" fill="url(#heroFlask)" />
+            <circle cx="85" cy="153" r="3" fill="#FFFFFF" opacity="0.9" />
+            <circle cx="96" cy="158" r="2.4" fill="#FFFFFF" opacity="0.9" />
+            <circle cx="91" cy="136" r="3.4" fill="#76E8C9" />
+          </svg>
+        </div>
+
+        <h1 class="welcome-title">Living Things &amp; Air</h1>
+        <p class="welcome-subtitle">Section Quiz (Set A) • Mochi’s Sparkle Lab</p>
+
+        <div class="info-pills">
+          <div class="info-pill">
+            <strong>19 Qs</strong>
+            <span>Parts A–D</span>
+          </div>
+          <div class="info-pill">
+            <strong>100</strong>
+            <span>Total Marks</span>
+          </div>
+          <div class="info-pill">
+            <strong>MC</strong>
+            <span>Tap to Play</span>
+          </div>
+        </div>
+
+        <div id="best-score-banner" class="best-score-banner hidden">
+          🏆 Best Score: <span id="best-score-value">0</span> / 100
+        </div>
+
+        <div class="reward-preview-box">
+          <div>🎵 <strong>Correct answer:</strong> Sparkling chime &amp; cheer!</div>
+          <div>🎬 <strong>Above 90 marks:</strong> Unlock Mochi’s animated cartoon!</div>
+          <div>🎆 <strong>100 marks:</strong> Fireworks &amp; Superstar celebration!</div>
+        </div>
+
+        <div class="settings-list">
+          <label class="toggle-row">
+            <span class="toggle-label">🔊 Sound &amp; Music</span>
+            <input type="checkbox" id="toggle-sound" class="switch-input" checked />
+          </label>
+          <label class="toggle-row">
+            <span class="toggle-label">⏱️ 15-Minute Timer</span>
+            <input type="checkbox" id="toggle-timer" class="switch-input" />
+          </label>
+          <label class="toggle-row">
+            <span class="toggle-label">🔀 Shuffle Answer Choices</span>
+            <input type="checkbox" id="toggle-shuffle" class="switch-input" />
+          </label>
+        </div>
+
+        <button type="button" id="start-quiz-btn" class="primary-btn">
+          Start Quiz ✨
+        </button>
+      </div>
+
+      <div id="ios-install-tip" class="ios-tip">
+        <span>📱 <strong>iPhone Tip:</strong> In Safari, tap <strong>Share → Add to Home Screen</strong> to use this like an app!</span>
+        <button type="button" id="dismiss-ios-tip" aria-label="Dismiss tip">×</button>
+      </div>
+    </section>
+
+    <!-- ==================== SCREEN 2: QUIZ ==================== -->
+    <section id="screen-quiz" class="screen" aria-label="Quiz question screen">
+      <header class="quiz-topbar">
+        <button type="button" id="quit-quiz-btn" class="icon-btn" aria-label="Back to home">← Home</button>
+        <div class="topbar-center">
+          <span id="progress-pill" class="progress-pill">1 / 19</span>
+          <span id="timer-pill" class="timer-pill hidden">15:00</span>
+        </div>
+        <button type="button" id="quiz-sound-btn" class="icon-btn" aria-label="Toggle sound">🔊</button>
+      </header>
+
+      <div class="progress-track" aria-hidden="true">
+        <div id="progress-fill" class="progress-fill"></div>
+      </div>
+
+      <div class="mascot-strip">
+        <div id="mini-mochi" class="mini-mochi" aria-hidden="true">🐰</div>
+        <div id="mascot-speech" class="mascot-speech">You’ve got this! Read carefully and tap your answer ✨</div>
+      </div>
+
+      <article id="question-card" class="question-card">
+        <div class="question-meta">
+          <span id="part-badge" class="part-badge part-rose">Part A • True or False</span>
+          <span id="marks-badge" class="marks-badge">5 marks</span>
+        </div>
+        <p id="question-context" class="question-context" style="display: none;"></p>
+        <div id="question-diagram"></div>
+        <h2 id="question-prompt" class="question-prompt"></h2>
+        <div id="options-container" class="options-container"></div>
+      </article>
+    </section>
+
+    <!-- ==================== SCREEN 3: RESULTS & REVIEW ==================== -->
+    <section id="screen-results" class="screen" aria-label="Quiz results and answer review">
+      <div class="score-hero-card">
+        <div class="score-eyebrow">Quiz Complete • Total Marks</div>
+        <div class="score-circle-wrap">
+          <span id="final-score-num" class="score-big">0</span>
+          <span class="score-outof">/ 100</span>
+        </div>
+        <div id="final-score-sub" class="score-submeta">Paper equivalent: 0 / 20 marks</div>
+        <div id="section-breakdown" class="section-breakdown"></div>
+      </div>
+
+      <!-- Dynamic Reward Stage (>90 cartoon, 100 fireworks, <=90 encouragement) -->
+      <div id="reward-stage-slot"></div>
+
+      <div class="results-actions">
+        <button type="button" id="retry-quiz-btn" class="primary-btn">Try Again ✨</button>
+        <button type="button" id="home-results-btn" class="secondary-btn">Home 🏠</button>
+      </div>
+
+      <section id="review-section" class="review-section" aria-label="Correct answers and explanations">
+        <div class="review-header">
+          <h2>Answer Key &amp; Review</h2>
+          <div class="filter-tabs" role="tablist">
+            <button type="button" class="filter-tab active" data-filter="all" role="tab" aria-selected="true">All (19)</button>
+            <button type="button" class="filter-tab" data-filter="wrong" role="tab" aria-selected="false">Missed</button>
+          </div>
+        </div>
+        <div id="review-list" class="review-list"></div>
+      </section>
+    </section>
+  </main>
+
+  <script src="./data/questions.js"></script>
+  <script src="./js/audio.js"></script>
+  <script src="./js/animations.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
