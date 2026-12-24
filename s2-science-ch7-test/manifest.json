@@ -1,0 +1,24 @@
+{
+  "name": "S2 Science Ch.7 Test Quiz",
+  "short_name": "Ch.7 Test",
+  "description": "2026–2027 Form 2 Science Chapter 7 Test (50 marks scaled to 100) interactive multiple-choice quiz for iPhone.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFF6FA",
+  "theme_color": "#FBDCEB",
+  "icons": [
+    {
+      "src": "./assets/apple-touch-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

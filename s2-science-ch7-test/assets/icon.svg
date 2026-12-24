@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="catBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE3EC" />
+      <stop offset="55%" stop-color="#F1E1FF" />
+      <stop offset="100%" stop-color="#DCF8F0" />
+    </linearGradient>
+    <linearGradient id="catLiquid" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF94CE" />
+      <stop offset="100%" stop-color="#B08BFF" />
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="56" fill="url(#catBg)" />
+  <path d="M46 52l5 12 12 5-12 5-5 12-5-12-12-5 12-5z" fill="#FFD166" />
+  <path d="M208 46l4 9 9 4-9 4-4 9-4-9-9-4 9-4z" fill="#FF8AC9" />
+  <!-- Kitten Ears -->
+  <polygon points="74,98 84,48 118,82" fill="#FFFFFF" stroke="#B695E8" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="84,88 89,62 108,82" fill="#FFC4E1" />
+  <polygon points="182,98 172,48 138,82" fill="#FFFFFF" stroke="#B695E8" stroke-width="5" stroke-linejoin="round" />
+  <polygon points="172,88 167,62 148,82" fill="#FFC4E1" />
+  <!-- Kitten Head -->
+  <ellipse cx="128" cy="126" rx="56" ry="46" fill="#FFFFFF" stroke="#B695E8" stroke-width="5" />
+  <!-- Mint Goggles -->
+  <circle cx="104" cy="116" r="18" fill="#ECFFF9" stroke="#4FD1AC" stroke-width="4.8" />
+  <circle cx="152" cy="116" r="18" fill="#ECFFF9" stroke="#4FD1AC" stroke-width="4.8" />
+  <path d="M122 116h12" stroke="#4FD1AC" stroke-width="4.8" stroke-linecap="round" />
+  <!-- Eyes, Whiskers, Mouth -->
+  <circle cx="104" cy="117" r="6" fill="#3D2B54" />
+  <circle cx="106" cy="114.5" r="2.2" fill="#FFFFFF" />
+  <circle cx="152" cy="117" r="6" fill="#3D2B54" />
+  <circle cx="154" cy="114.5" r="2.2" fill="#FFFFFF" />
+  <ellipse cx="87" cy="136" rx="9" ry="5" fill="#FFB5D8" opacity="0.75" />
+  <ellipse cx="169" cy="136" rx="9" ry="5" fill="#FFB5D8" opacity="0.75" />
+  <path d="M120 135 q4 5 8 0 q4 5 8 0" fill="none" stroke="#3D2B54" stroke-width="3.5" stroke-linecap="round" />
+  <g stroke="#B695E8" stroke-width="3" stroke-linecap="round">
+    <line x1="62" y1="128" x2="78" y2="131" />
+    <line x1="60" y1="140" x2="77" y2="139" />
+    <line x1="194" y1="128" x2="178" y2="131" />
+    <line x1="196" y1="140" x2="179" y2="139" />
+  </g>
+  <!-- Flask -->
+  <path d="M116 164h24v16l24 34a14 14 0 0 1-11.5 22h-49A14 14 0 0 1 92 214l24-34z" fill="#FFFFFF" stroke="#9B7EDE" stroke-width="4.5" />
+  <path d="M104 202h48l10 14a10 10 0 0 1-8 16h-52a10 10 0 0 1-8-16z" fill="url(#catLiquid)" />
+  <circle cx="122" cy="212" r="4" fill="#FFFFFF" opacity="0.88" />
+  <circle cx="137" cy="220" r="3" fill="#FFFFFF" opacity="0.88" />
+</svg>
